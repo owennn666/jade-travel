@@ -1,0 +1,44 @@
+[
+  {
+    "line": "CC",
+    "color": "#e8a317",
+    "name_vi": "vàng",
+    "name_zh": "黄线"
+  },
+  {
+    "line": "DT",
+    "color": "#005ec4",
+    "name_vi": "xanh dương",
+    "name_zh": "蓝线"
+  },
+  {
+    "line": "EW",
+    "color": "#009645",
+    "name_vi": "xanh lá",
+    "name_zh": "绿线"
+  },
+  {
+    "line": "NS",
+    "color": "#d42e12",
+    "name_vi": "đỏ",
+    "name_zh": "红线"
+  },
+  {
+    "line": "NE",
+    "color": "#9900aa",
+    "name_vi": "tím",
+    "name_zh": "紫线"
+  },
+  {
+    "line": "TE",
+    "color": "#9d5b25",
+    "name_vi": "nâu",
+    "name_zh": "棕线"
+  },
+  {
+    "line": "CG",
+    "color": "#009645",
+    "name_vi": "xanh lá",
+    "name_zh": "绿线"
+  }
+]

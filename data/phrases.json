@@ -1,0 +1,10 @@
+[
+  { "id": "toilet", "cat": "ask", "vi": "Nhà vệ sinh ở đâu?", "en": "Where is the toilet?", "zh": "厕所在哪里？" },
+  { "id": "lost", "cat": "ask", "vi": "Tôi bị lạc. Bạn giúp tôi được không?", "en": "I am lost. Can you help me?", "zh": "我迷路了，可以帮我吗？" },
+  { "id": "mrt", "cat": "transport", "vi": "Đi đến ga MRT gần nhất như thế nào?", "en": "How do I get to the nearest MRT station?", "zh": "最近的地铁站怎么走？" },
+  { "id": "address", "cat": "transport", "vi": "Làm ơn đưa tôi đến địa chỉ này.", "en": "Please take me to this address.", "zh": "请带我去这个地址。" },
+  { "id": "price", "cat": "food", "vi": "Bao nhiêu tiền?", "en": "How much is this?", "zh": "这个多少钱？" },
+  { "id": "notspicy", "cat": "food", "vi": "Làm ơn đừng cho cay.", "en": "Not spicy, please.", "zh": "不要辣。" },
+  { "id": "help", "cat": "emergency", "vi": "Tôi cần giúp đỡ!", "en": "I need help!", "zh": "我需要帮助！" },
+  { "id": "ambulance", "cat": "emergency", "vi": "Làm ơn gọi xe cấp cứu!", "en": "Please call an ambulance!", "zh": "请叫救护车！" }
+]
