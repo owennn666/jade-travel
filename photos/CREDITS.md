@@ -81,3 +81,37 @@
 | food-hill-street-tai-hwa-pork-noodle | Ken Marshall / Wikimedia Commons, CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Hill_Street_Tai_Hwa_Pork_Noodle.jpg | CC BY 2.0 |
 | food-mr-appam-maxwell | Bahnfrend / Wikimedia Commons, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Maxwell_Food_Centre,_2024_(05).jpg | CC BY-SA 4.0 |
 | cafe-tong-ah-eating-house | Vavavis / Wikimedia Commons, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Keong_Saik_Road_Singapore.jpg | CC BY-SA 4.0 |
+| food-uncle-ah-teck-laksa | Aaaatu / Wikimedia Commons, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Chinatown_Complex_food_Centre_during_the_Chinese_New_Year.jpg | CC BY-SA 4.0 |
+| food-ji-ji-noodle-house | Kbseah / Wikimedia Commons, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hong_Lim_Market_and_Food_Centre,_interior.jpg | CC BY-SA 4.0 |
+| food-heng-kee-curry-chicken-noodle | Kbseah / Wikimedia Commons, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hong_Lim_Market_and_Food_Centre,_entrance.jpg | CC BY-SA 4.0 |
+| food-nam-sing-hokkien-mee | saragoldsmith / Flickr, CC BY 2.0 | https://www.flickr.com/photos/40098061@N00/4263387583 | CC BY 2.0 |
+| food-lao-fu-zi-char-kway-teow | Kai Hendry / Flickr, CC BY 2.0 | https://www.flickr.com/photos/16105436@N00/13948281147 | CC BY 2.0 |
+| food-hong-heng-sotong-prawn-mee | Kbseah / Wikimedia Commons, CC BY-SA 4.0 | https://commons.wikimedia.org/w/index.php?curid=174743122 | CC BY-SA 4.0 |
+| food-hup-kee-oyster-omelette | Kbseah / Wikimedia Commons, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Newton_Food_Centre_food_stalls.jpg | CC BY-SA 4.0 |
+| food-song-kee-fish-porridge | Kbseah / Wikimedia Commons, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Newton_Food_Centre_central_courtyard.jpg | CC BY-SA 4.0 |
+| food-wok-hei-hor-fun | Kbseah / Wikimedia Commons, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Redhill_Market_and_Food_Centre,_interior.jpg | CC BY-SA 4.0 |
+| food-beach-road-fish-head-bee-hoon | Kbseah / Wikimedia Commons, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Whampoa_Makan_Place,_exterior.jpg | CC BY-SA 4.0 |
+| food-song-fa-bak-kut-teh | Chainwit / Wikimedia Commons, CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Song_Fa_Bak_Kut_Teh,_New_Bridge_Rd,_Singapore_(2023)_01.jpg | CC BY 4.0 |
+| food-kok-sen | Terence Ong / Wikimedia Commons, CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Keong_Saik_Road_2.JPG | CC BY 2.5 |
+| food-hjh-maimunah | chooyutshing / Flickr, Public Domain Mark 1.0 | https://www.flickr.com/photos/25802865@N08/54965481307 | Public Domain Mark 1.0 |
+| food-the-blue-ginger | Hyoh / Flickr, CC BY-SA 2.0 | https://www.flickr.com/photos/28144035@N05/4371366935 | CC BY-SA 2.0 |
+| food-jumbo-seafood-riverside | nickgraywfu / Flickr, CC BY-SA 2.0 | https://www.flickr.com/photos/35034365374@N01/3511426006 | CC BY-SA 2.0 |
+| food-wee-nam-kee-united-square | DanceMusicLover13 / Wikimedia Commons, CC BY-SA 3.0 | https://commons.wikimedia.org/w/index.php?curid=47933884 | CC BY-SA 3.0 |
+| cafe-heap-seng-leong | Kaeru / Flickr, CC BY 2.0 | https://www.flickr.com/photos/51035756584@N01/29797316534 | CC BY 2.0 |
+| cafe-toast-box-ion | chooyutshing / Flickr, CC BY 2.0 | https://www.flickr.com/photos/25802865@N08/52595179679 | CC BY 2.0 |
+| cafe-twenty-eight-national-gallery | chooyutshing / Flickr, Public Domain Mark 1.0 | https://www.flickr.com/photos/25802865@N08/55115146359 | Public Domain Mark 1.0 |
+| cafe-hvala-odeon | chooyutshing / Flickr, CC BY 2.0 | https://www.flickr.com/photos/25802865@N08/53060439611 | CC BY 2.0 |
+| cafe-le-jardin-fort-canning | Jack at Wikipedia / Flickr, CC BY-SA 2.0 | https://www.flickr.com/photos/11495326@N00/26415186611 | CC BY-SA 2.0 |
+| cafe-frankie-ferns-holland | linkway88 / Flickr, CC BY 2.0 | https://www.flickr.com/photos/10179767@N00/6236593949 | CC BY 2.0 |
+| cafe-yi-man-fen-somerset | travel oriented / Flickr, CC BY-SA 2.0 | https://www.flickr.com/photos/99958070@N02/16028395597 | CC BY-SA 2.0 |
+| cafe-merci-marcel-tiong-bahru | Tony Peters / Flickr, CC BY 2.0 | https://www.flickr.com/photos/7538452@N03/24411189024 | CC BY 2.0 |
+| cafe-the-coach-weave | Schristia / Flickr, CC BY-SA 2.0 | https://www.flickr.com/photos/12054060@N04/4582398047 | CC BY-SA 2.0 |
+| sight-exploria | GeorgeTan#5 / Flickr, CC0 1.0 | https://www.flickr.com/photos/198109102@N06/54363566527 | CC0 1.0 |
+| shop-bengawan-solo-bugis-junction | chooyutshing / Flickr, Public Domain Mark 1.0 | https://www.flickr.com/photos/25802865@N08/54707195768 | Public Domain Mark 1.0 |
+| shop-irvins-bugis-junction | chooyutshing / Flickr, Public Domain Mark 1.0 | https://www.flickr.com/photos/25802865@N08/54710966794 | Public Domain Mark 1.0 |
+| food-may-pho-culture | Nicolas Lannuzel. / Wikimedia Commons, CC BY-SA 2.0 | https://commons.wikimedia.org/w/index.php?curid=32322888 | CC BY-SA 2.0 |
+| food-long-phung-chinatown | chooyutshing / Flickr, CC BY 2.0 | https://www.flickr.com/photos/25802865@N08/52694610522 | CC BY 2.0 |
+| food-five-star-kampung-chicken-rice-east-coast | Jnzl's Photos / Flickr, CC BY 2.0 | https://www.flickr.com/photos/102748040@N03/10260929764 | CC BY 2.0 |
+| food-no-signboard-seafood-geylang | David Berkowitz / Flickr, CC BY 2.0 | https://www.flickr.com/photos/25897810@N00/9046172079 | CC BY 2.0 |
+| food-rich-and-good-cake-shop | Jnzl's Photos / Flickr, CC BY 2.0 | https://www.flickr.com/photos/102748040@N03/15153478110 | CC BY 2.0 |
+| food-fatt-choy-eating-house | chooyutshing / Flickr, CC BY 2.0 | https://www.flickr.com/photos/25802865@N08/54507119628 | CC BY 2.0 |
