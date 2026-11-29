@@ -305,3 +305,30 @@ Feel free / Wikimedia Commons, CC BY 4.0 | https://commons.wikimedia.org/wiki/Fi
 | sight-bird-paradise (more) | chooyutshing / Flickr, CC BY 2.0 | https://www.flickr.com/photos/25802865@N08/53117003826 | CC BY 2.0 |
 | shop-bengawan-solo-bugis-junction | Someformofhuman / Wikimedia Commons, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bugis_Junction_Singapore.jpg | CC BY-SA 4.0 |
 | food-may-pho-culture | Terence Ong / Wikimedia Commons, CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Fook_Hai_Building.JPG | CC BY 2.5 |
+
+| photos/food-kitchenman-nasi-lemak.jpg | Kai Hendry · CC BY 2.0 · https://www.flickr.com/photos/16105436@N00/6524353909 （代表菜色：香料炸雞腿椰漿飯，非本店） |
+| photos/food-blanco-court-prawn-mee.jpg | lazy fri13th · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Singapore_prawn_noodle_soup.jpg （代表菜色：新加坡蝦麵湯，非本店） |
+| photos/food-hjh-maimunah.jpg | Alpha (avlxyz) · CC BY-SA 2.0 · https://www.flickr.com/photos/10559879@N00/3158453383 （代表菜色：巴東飯配仁當牛肉，非本店） |
+| photos/food-wok-and-toast.jpg | Jpatokal · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Newton_HokkienMee.JPG （代表菜色：福建炒蝦麵，攝於紐頓小販中心，非本店） |
+| photos/cafe-yy-kafei-dian.jpg | Jonathan Lin (jonolist) · CC BY-SA 2.0 · https://www.flickr.com/photos/46635911@N00/3687611030 （代表菜色：咖椰牛油包，非本店） |
+| photos/cafe-merci-marcel-tiong-bahru.jpg | Alpha (avlxyz) · CC BY-SA 2.0 · https://www.flickr.com/photos/10559879@N00/4074100141 （代表菜色：法式火腿芝士三明治 Croque，非本店） |
+| photos/cafe-tiong-bahru-bakery.jpg | Jean-Marc ALBERT (WikiJM) · CC BY-SA 2.0 · https://www.flickr.com/photos/78045362@N03/9936048173 （代表菜色：焦糖牛油酥 Kouign Amann，非本店） |
+| photos/cafe-pierre-herme-weave.jpg | Tristan Ferne · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Various_Pierre_Herme_macarons.jpg （代表菜色：Pierre Hermé 馬卡龍，非 WEAVE 本店拍攝） |
+| photos/cafe-homm-dessert-weave.jpg | NuCastiel · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Cha_Thai_Bingsu_or_(Bingsu_Thai_milk_tea)_(39921385751).jpg （代表菜色：泰式奶茶雪花冰，攝於曼谷，非本店） |
+| photos/cafe-the-coach-weave.jpg | Katherine Lim (ultrakml) · CC BY 2.0 · https://www.flickr.com/photos/34948727@N00/13002875223 （代表菜色：魯本三明治，非本店） |
+| photos/sight-rainforest-wild-adventure.jpg | Justanothersgwikieditor · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Rainforest_Wild_ASIA_main_entrance.jpg （本園入口，掛 Rainforest Wild ASIA 招牌，即西區舊稱） |
+| photos/sight-exploria.jpg | GeorgeTan#5 · CC0 1.0 · https://www.flickr.com/photos/198109102@N06/54363566527 （園區照：萬禮動物園旁步道，非本設施） |
+| photos/food-five-star-kampung-chicken-rice-east-coast.jpg | Alpha (avlxyz) · CC BY-SA 2.0 · https://www.flickr.com/photos/10559879@N00/2499256240 （代表菜色：海南雞飯，攝於麥士威天天雞飯，非本店） |
+| photos/cafe-tong-ah-eating-house.jpg | Aapo Haapanen (decade_null) · CC BY 2.0 · https://www.flickr.com/photos/39952962@N00/9575232043 （代表菜色：咖椰吐司配半生熟蛋，非本店） |
+| photos/food-ng-ah-sio-bak-kut-teh-rangoon.jpg | Kars Alfrink (Kaeru) · CC BY 2.0 · https://www.flickr.com/photos/51035756584@N01/25805701162 （本店：Flickr 定位距 208 Rangoon Road 約 25 公尺） |
+| photos/food-rich-and-good-cake-shop.jpg | Peachyeung316 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Pandan_swiss_roll.jpg （代表菜色：班蘭蛋糕卷，非本店） |
+| id | 攝影者 | 來源頁網址 | 授權 |
+|---|---|---|---|
+| food-boon-tong-kee-balestier | RAGURAM RAMESHKUMAR / Wikimedia Commons, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Boon_Tong_Kee,_Balestier_Road_-_RAGURAM_22.jpg | CC BY-SA 4.0 |
+| food-boon-tong-kee-balestier (more) | RAGURAM RAMESHKUMAR / Wikimedia Commons, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Boon_Tong_Kee,_Balestier_Road_-_RAGURAM_24.jpg | CC BY-SA 4.0 |
+| food-boon-tong-kee-balestier (more，representative photo, not this venue) | ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:White_chicken_rice.jpg | CC BY-SA 3.0 |
+| food-beach-road-scissors-cut-curry-rice（representative photo, not this venue） | Banej / Wikimedia Commons, CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Hainanese_Curry_Rice_by_Banej.jpg | CC BY-SA 3.0 |
+| food-beach-road-scissors-cut-curry-rice (more，同品牌 VivoCity 分店、非本店) | chooyutshing / Flickr, Public Domain Mark 1.0 | https://www.flickr.com/photos/25802865@N08/54952375871 | Public Domain Mark 1.0 |
+| food-geylang-lor-9-frog-porridge（representative photo, not this venue） | Charles Haynes / Flickr, CC BY-SA 2.0 | https://www.flickr.com/photos/87232391@N00/4191126131 | CC BY-SA 2.0 |
+| food-geylang-lor-9-frog-porridge (more，representative photo, not this venue) | Charles Haynes / Flickr, CC BY-SA 2.0 | https://www.flickr.com/photos/87232391@N00/4191126625 | CC BY-SA 2.0 |
+| food-geylang-lor-9-frog-porridge (more，同品牌芽笼九巷分行摊位 2009 年、非本店) | Charles Haynes / Flickr, CC BY-SA 2.0 | https://www.flickr.com/photos/87232391@N00/4191888380 | CC BY-SA 2.0 |
